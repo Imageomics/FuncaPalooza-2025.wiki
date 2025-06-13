@@ -7,6 +7,8 @@ Welcome to the FuncaPalooza 2025 wiki!
 **Dates**: Aug 18-21, 2025<br/>
 **Location**: [Imageomics HQ @ TDAI (Translational Data Analytics Institute)](https://tdai.osu.edu/pomerene-hall), Pomerene Hall Room 320, 1760 Neil Ave., Columbus, OH 43210
 
+[**Call for Participation**](https://github.com/Imageomics/FuncaPalooza-2025/blob/main/CfP.md)
+
 ### Workshop
 
 * [Agenda](Agenda)
