@@ -1,7 +1,5 @@
 _This is currently in draft stage and still developing. Input welcome, please use the [issue tracker](https://github.com/Imageomics/Funcapalooza-2025/issues)._
 
-We will have 3.5 full days (Aug. 18-21, 2025) of participant-driven collaborative hands-on work, with coffee breaks and end of day read-outs on projects. Expect structure similar to our previous Palooza events: [Beetlepalooza](https://github.com/Imageomics/BeetlePalooza-2024/wiki/Agenda) and [Image Datapalooza](https://github.com/Imageomics/Image-Datapalooza-2023/wiki/Agenda).
-
 ## Day 1 (Aug 18)
 
 | Time | Activity | Lead |
