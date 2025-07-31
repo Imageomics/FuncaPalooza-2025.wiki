@@ -2,7 +2,7 @@
 
 We will have 3.5 full days (Aug. 18-21, 2025) of participant-driven collaborative hands-on work, with coffee breaks and end of day read-outs on projects. Expect structure similar to our previous Palooza events: [Beetlepalooza](https://github.com/Imageomics/BeetlePalooza-2024/wiki/Agenda) and [Image Datapalooza](https://github.com/Imageomics/Image-Datapalooza-2023/wiki/Agenda).
 
-# Day 1 (Aug 18)
+## Day 1 (Aug 18)
 
 | Time | Activity | Lead |
 |------|----------|------|
@@ -19,3 +19,15 @@ We will have 3.5 full days (Aug. 18-21, 2025) of participant-driven collaborativ
 | 3:00 | _Coffee break_
 | 3:15 | Bootcamps, work in subgroups
 | 6:30 | Welcome Social -- Location TBD
+
+## Days 2-3 (Aug 19-20)
+* 9:00am - 5.00pm: Work in subgroups
+* 12-1pm: _Lunch (catered)_
+* 5:00pm Afternoon Standup: Accomplishments and challenges of the day, goals for next day
+
+## Day 4 (Aug 21)
+* 9:00am - finalize report outs from subgroups
+* 11:30am 
+  - _Catered lunch_
+* 11:45am Report out from subgroups on accomplishments, challenges, follow-up plans
+* 1:30pm Wrap up
