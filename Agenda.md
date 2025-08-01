@@ -7,7 +7,7 @@ _This is currently in draft stage and still developing. Input welcome, please us
 | 8:00am | _Arrival and getting set up_
 | 8:15 | Imageomics introduction, Workshop Guidelines | Diane Boghrat
 | 8:30 | Stage setting presentations | Marta Jarzyna, Sam Stevens
-| 9:15 | Icebreaker
+| 9:20 | Icebreaker
 | 10:20 | _Coffee Break_
 | 10:30 | [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) group pitches, part 1
 | 11:15 | Discussion and refinement 
