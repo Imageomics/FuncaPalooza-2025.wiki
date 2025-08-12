@@ -1,4 +1,4 @@
-__| Name |GitHub ID |Institution |Interests |Skills |
+| Name |GitHub ID |Institution |Interests |Skills |
 |------|--------|-----|-------------------|-------------------|
 | [Elizabeth Campolongo](https://egrace479.github.io/) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-0846-2413)| [egrace479](https://github.com/egrace479) | Imageomics Institute and ABC Global Climate Center, The Ohio State University | Interdisciplinary Research, Imageomics, Mathematics, and Data Science; Reproducibility, reusability, and accessibility | Python programming, data visualization and analysis, TDA and ML; FAIR software and data
 | [Alyson East](https://aeastecology.wixsite.com/website) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-1143-1255) | [AlysonEast](https://github.com/AlysonEast)| Department of Ecology and Environmental Science, University of Maine | Landscape Ecology, Macroecology, Spatial Data Science, Disturbance | R, Python, Linux, Vim, Google Earth Engine, GrassGIS
