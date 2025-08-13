@@ -14,4 +14,5 @@ Welcome to the FuncaPalooza 2025 wiki!
 * [Agenda](Agenda)
 * [Participants](Participants)
 * [Code of Conduct](https://github.com/Imageomics/FuncaPalooza-2025/blob/main/CODE_OF_CONDUCT.md)
+* [Product Licensing and Release Policy](https://github.com/Imageomics/FuncaPalooza-2025/wiki/Product-Licensing-and-Release-Policy)
 
