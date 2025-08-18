@@ -1,5 +1,6 @@
 # Project subgroups
 
+<!--
 Please document your subgroup(s) here, following the template.
 
 ## Subgroup \<NUMBER\>: \<SUBGROUP TITLE\>
@@ -19,7 +20,7 @@ etc
 
 
 ***
-
+-->
 ## Subgroup 1: Improving Drone-based Functional Trait Ecology using Continuous Latent Spaces
 
 For the computation side: refer to Issue #14 for additional details. In summary: compare objection detection results with additional features obtained from a continuous latent space method (i.e CTL). 
