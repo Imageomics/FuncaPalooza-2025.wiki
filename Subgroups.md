@@ -20,18 +20,22 @@ etc
 
 ***
 
-## Subgroup 1: Drone-based functional trait ecology
+## Subgroup 1: Improving Drone-based Functional Trait Ecology using Continuous Latent Spaces
 
-Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists.
+For the computation side: refer to Issue #14 for additional details. In summary: compare objection detection results with additional features obtained from a continuous latent space method (i.e CTL). 
 
 **Goals:** A succinct enumeration of what the group aims to accomplish
+
+For the computation side: obtain better performance from object detection methods augmented with continuous latent space features and understand areas of improvement/difference.
 
 **Members:**
 
 - Scott LaRocca
-- \<GROUP MEMBER2\>
+- Nohemi-Huanca Nunez
+- Matt Thompson
+- Will Weaver
+- Meilun Zhou
 
-etc
 
 **Outcomes**: Document and/or link outcomes or results here when accomplished.
 
