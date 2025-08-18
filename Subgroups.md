@@ -71,7 +71,7 @@ Short description of the rationale and objective for your subgroup. You can incl
 - Sol Parra
 - Elizabeth Campolongo
 - Michael Silagy
-- ...
+- Jacob Beattie
 - ...
 
 etc
