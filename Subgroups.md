@@ -38,7 +38,7 @@ etc
 
 ***
 
-## Subgroup <NUMBER>: <SUBGROUP TITLE>
+## Subgroup 2: Cichlid2
 
 Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists.
 
@@ -46,8 +46,11 @@ Short description of the rationale and objective for your subgroup. You can incl
 
 **Members:**
 
-- \<GROUP MEMBER1\>
-- \<GROUP MEMBER2\>
+- Luke Meyer
+- Juan Garcia
+- ...
+- ...
+- ...
 
 etc
 
