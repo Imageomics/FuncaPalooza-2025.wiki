@@ -121,9 +121,9 @@ Short description of the rationale and objective for your subgroup. You can incl
 
 ## Subgroup 5: The Beatles
 
-Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists.
+Ground beetles have long been exclaimed as bioindicators of ecosystem health. However, the utility of ground beetles as bioindicators has not been tested at broad spatial scales. In this project we look to build AI tools that allow us to use images of pinned ground beetles collected at NEON sites across the United States test if land-use/disturbance history of NEON sites are predicted based on trait composition of ground beetles at NEON sites.
 
-**Goal:** A succinct statement of what the group aims to accomplish
+**Goal:** We hope to begin to answer the question: Are ground beetles really bioindicators. In order to achieve this goal, we plan to 1) Segment individual beetle parts and classify if we can use the individual beetle parts as measurable traits; 2) Train a Sparse Autoencoder (SAE) on images of individual ground beetles to find novel traits; and 3) Predict land-use/disturbance history as a function of trait space. 
 
 **Members:**
 
@@ -133,9 +133,7 @@ Short description of the rationale and objective for your subgroup. You can incl
 - Sam Stevens
 - SM Rayeed
 - Fangxun Liu
-- ...
-
-etc
+- Eric Sokol
 
 **Outcomes**: Document and/or link outcomes or results here when accomplished.
 
