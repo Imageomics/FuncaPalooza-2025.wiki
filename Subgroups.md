@@ -70,6 +70,7 @@ Short description of the rationale and objective for your subgroup. You can incl
 - Andressa Viol
 - Sol Parra
 - Elizabeth Campolongo
+- Michael Silagy
 - ...
 - ...
 
