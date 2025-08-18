@@ -105,14 +105,14 @@ Short description of the rationale and objective for your subgroup. You can incl
 
 Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists.
 
-**Goal:** A succinct statement of what the group aims to accomplish
-
+**Goal:** A dataset of egg traits from around the world, including shape and color.
 **Members:**
 
-- Yu
-- Paul
-- ...
-- ...
+- Yu Tsai-Chen
+- Paul Metzler
+- Marta Jarzyna
+- Net Zhang
+
 
 etc
 
