@@ -87,13 +87,14 @@ Short description of the rationale and objective for your subgroup. You can incl
 **Members:**
 
 - Andressa Viol
-- Sol Parra
+- Sol Carolina Parra Santos
 - Elizabeth Campolongo
 - Michael Silagy
 - Jacob Beattie
-- ...
+- David Carlyn
+- Ziheng Zhang
 
-etc
+**Project Repository:** https://github.com/Imageomics/mimicry-madness
 
 **Outcomes**: Document and/or link outcomes or results here when accomplished.
 
