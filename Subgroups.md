@@ -55,7 +55,7 @@ Both: Have a good time!
 - Maria Napolitani
 - Net Zhang
 - Luke Meyers
-- Ankit Uphadyay
+- Ankit Upadhyay
 
 
 **Outcomes**: 
