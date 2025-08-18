@@ -98,7 +98,7 @@ etc
 
 ***
 
-## Subgroup <NUMBER>: <SUBGROUP TITLE>
+## Subgroup 5: The Beatles
 
 Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists.
 
@@ -106,13 +106,17 @@ Short description of the rationale and objective for your subgroup. You can incl
 
 **Members:**
 
-- \<GROUP MEMBER1\>
-- \<GROUP MEMBER2\>
+- Mike Belitz
+- Aly East
+- Sydne Record
+- Sam Stevens
+- SM Rayeed
+- ...
+- ...
 
 etc
 
 **Outcomes**: Document and/or link outcomes or results here when accomplished.
-
 
 ***
 
