@@ -93,6 +93,7 @@ Short description of the rationale and objective for your subgroup. You can incl
 - Jacob Beattie
 - David Carlyn
 - Ziheng Zhang
+- Xinyue Ma
 
 **Project Repository:** https://github.com/Imageomics/mimicry-madness
 
