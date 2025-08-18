@@ -38,23 +38,38 @@ etc
 
 ***
 
-## Subgroup 2: Cichlid2
+## Subgroup 2: Cicli2 _(Ciclidos)_
 
 Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists.
 
-**Goal:** A succinct enumeration of what the group aims to accomplish
+**Goal(s):** Biological Goals: Functional Diversity from Video/images between Rivers, understand which traits contribute most to community level variation and how much intraspecific variation is present. 
+
+Computational goals: Extract a multiple trait descriptions from images, compare methods for funcational characterization (morphometrics vs embeddings), generalizable pipeline that is easy for others to use. 
+
+Both: Have a good time! 
 
 **Members:**
-
-- Luke Meyer
+- Angel Estruches
 - Juan Garcia
-- ...
-- ...
-- ...
+- Braden DeMattei
+- Maria Napolitani
+- Net Zhang
+- Luke Meyers
+- Ankit Uphadyay
 
-etc
 
-**Outcomes**: Document and/or link outcomes or results here when accomplished.
+**Outcomes**: 
+
+(steps, to be replaced with products)
+* Process fish videos and images to gather fish annotations
+    * Extract frames from videos (hyperparam FPS)
+    * Perform detection
+    * Explore segmentation--full body and specific body parts
+* Prompt LLM to generate textual trait description from images
+* Work with ontology and look at distance between traits.
+* Compare Trait Descriptions, Morphometrics, Embeddings 
+* Generate trait space comparisons across biological variable
+* Explore other biological questions that could answered.
 
 
 ***
