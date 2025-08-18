@@ -79,7 +79,7 @@ etc
 
 ***
 
-## Subgroup <NUMBER>: <SUBGROUP TITLE>
+## Subgroup 4: Global eggheads
 
 Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists.
 
@@ -87,13 +87,14 @@ Short description of the rationale and objective for your subgroup. You can incl
 
 **Members:**
 
-- \<GROUP MEMBER1\>
-- \<GROUP MEMBER2\>
+- Yu
+- Paul
+- ...
+- ...
 
 etc
 
 **Outcomes**: Document and/or link outcomes or results here when accomplished.
-
 
 ***
 
