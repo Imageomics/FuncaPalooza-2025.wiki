@@ -114,8 +114,6 @@ Short description of the rationale and objective for your subgroup. You can incl
 - Net Zhang
 
 
-etc
-
 **Outcomes**: Document and/or link outcomes or results here when accomplished.
 
 ***
