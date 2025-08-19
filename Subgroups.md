@@ -117,7 +117,7 @@ Our group aims to better understand mimicry between different species. In partic
     - Does this strength of similarity correlate with other variables (such as geographic proximity, and population abundance)?
     - How does the distribution of phenotypical space differ between models and mimics?
 
-**Goal:** A succinct enumeration of what the group aims to accomplish
+**Goal:** Extract visual traits between model and mimic species for quantitative analysis.
 
 **Members:**
 
