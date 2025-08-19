@@ -25,6 +25,14 @@ etc
 
 For the computation side: refer to Issue #14 for additional details. In summary: compare objection detection results with additional features obtained from a continuous latent space method (i.e CTL). 
 
+8/19
+* Get update from ecology team about data/goals
+* Set up AWIR (Meilun's data) into YOLO format and implement YOLOv11 on dataset. 2 versions. 
+** First version: cropped to 1 animal per scene (easy problem)
+** Second version: larger tiles with multiple animals per scene (harder ish problem)
+* Begin annotation/data processing 
+
+
 **Goals:** 
 
 For the computation side: obtain better performance from object detection methods augmented with continuous latent space features and understand areas of improvement/difference.
