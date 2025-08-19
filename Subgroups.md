@@ -87,6 +87,7 @@ Both: Have a good time!
 - Net Zhang
 - Luke Meyers
 - Ankit Upadhyay
+- Hilmar Lapp
 
 
 **Outcomes**: 
@@ -176,6 +177,7 @@ Ground beetles have long been exclaimed as bioindicators of ecosystem health. Ho
 - SM Rayeed
 - Fangxun Liu
 - Eric Sokol
+- Hilmar Lapp
 
 **Outcomes**: Document and/or link outcomes or results here when accomplished.
 
