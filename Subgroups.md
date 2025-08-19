@@ -37,6 +37,17 @@ Second version: larger tiles with multiple animals per scene (harder ish problem
 
 * Begin annotation/data processing 
 
+Ecology Updates
+* Plant/Leaf Project: 
+
+two levels of representation: image/plant level and object/leaf level.
+
+Action item: annotate leaf level bounding boxes and traits for leaf level
+
+* Land Cover Project: 
+
+Action item: install deepforest and labeling boxes with traits
+
 
 **Goals:** 
 
