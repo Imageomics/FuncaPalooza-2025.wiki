@@ -26,6 +26,8 @@ etc
 For the computation side: refer to Issue #14 for additional details. In summary: compare objection detection results with additional features obtained from a continuous latent space method (i.e CTL). 
 
 8/19
+
+Computation Updates
 * Get update from ecology team about data/goals
 * Set up AWIR (Meilun's data) into YOLO format and implement YOLOv11 on dataset. 2 versions. 
 
