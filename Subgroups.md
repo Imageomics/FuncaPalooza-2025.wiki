@@ -107,7 +107,15 @@ Both: Have a good time!
 
 ## Subgroup 3: Mimic Madness
 
-Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists.
+Our group aims to better understand mimicry between different species. In particular, we have two datasets with different questions:
+- Wasp-Moth:
+    - Moths mimic wasp to deter predators
+    - What species of wasp is the moth mimicing? With that, what visual traits are being shared between the model and mimic and what differs?
+- Snakes:
+    - Non/less venomous snakes mimic very venomous snakes to deter bird predators.
+    - How well do the mimics do at representing the model (venomous) snakes?
+    - Does this strength of similarity correlate with other variables (such as geographic proximity, and population abundance)?
+    - How does the distribution of phenotypical space differ between models and mimics?
 
 **Goal:** A succinct enumeration of what the group aims to accomplish
 
