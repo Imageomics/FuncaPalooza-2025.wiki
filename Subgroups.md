@@ -179,6 +179,9 @@ Ground beetles have long been exclaimed as bioindicators of ecosystem health. Ho
 - Eric Sokol
 - Hilmar Lapp
 
+**Updates**: 
+* 8/19: Part of the group is working on setting up the system to run a SAE model on segmented ground beetle images. Other members of the group are working on compiling NEON site land-use history data. We are also compiling a list of functional traits that have been collected in past ground beetle research. We came up with an approach for quantifying SAE outputs and overlapping them with segmented beetle body parts. Towards the end of the day, the group is annotating images to run the segmentation.
+
 **Outcomes**: Document and/or link outcomes or results here when accomplished.
 
 **Project Repo**: https://github.com/Imageomics/Beyond-Beetle-Body-Size
