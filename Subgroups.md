@@ -141,9 +141,13 @@ Our group aims to better understand mimicry between different species. In partic
 Using citizen science images of bird eggs, we aim to create a global database of egg traits. We plan to use this database to answer questions about related to egg predation and more!
 
 **Goal:** A dataset of egg traits from around the world, including shape and color. 
+
 🥚 Egg photos will be masked and segmented ✅
+
 🥚 Using traditional CV methods we will determine color and pattern
+
 🥚 Using environmental, altitude, latitude, and predator range data, we will determine if color and pattern are related to predation risk
+
 
 **Members:**
 
