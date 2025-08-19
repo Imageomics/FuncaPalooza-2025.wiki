@@ -28,8 +28,11 @@ For the computation side: refer to Issue #14 for additional details. In summary:
 8/19
 * Get update from ecology team about data/goals
 * Set up AWIR (Meilun's data) into YOLO format and implement YOLOv11 on dataset. 2 versions. 
-** First version: cropped to 1 animal per scene (easy problem)
-** Second version: larger tiles with multiple animals per scene (harder ish problem)
+
+First version: cropped to 1 animal per scene (easy problem)
+
+Second version: larger tiles with multiple animals per scene (harder ish problem)
+
 * Begin annotation/data processing 
 
 
