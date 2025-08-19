@@ -153,5 +153,5 @@ Ground beetles have long been exclaimed as bioindicators of ecosystem health. Ho
 
 **Outcomes**: Document and/or link outcomes or results here when accomplished.
 
-*** Github Repo: https://github.com/Imageomics/Beyond-Beetle-Body-Size
+**Project Repo**: https://github.com/Imageomics/Beyond-Beetle-Body-Size
 
