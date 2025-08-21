@@ -92,7 +92,7 @@ Computational goals: Extract a multiple trait descriptions from images, compare 
 Both: Have a good time! 
 
 **Members:**
-- Angel Estruches
+- Angel Estruche
 - Juan Garcia
 - Braden DeMattei
 - Maria Napolitani
