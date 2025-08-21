@@ -162,12 +162,14 @@ We merged iNaturalist citizen science photos of eggs with photos from GBIF (Glob
 
 **Next Steps:**
 
-Address false positive predictions from Grounding Dino detection  
-Improve cropping
-Modify code to support batch inference
-Extract trait data such as RGB color, shape, and pattern 
-Link them to global environmental data such as weather, elevation, predation risk
-Analyze global patterns of egg traits
+- Address false positive predictions from Grounding Dino detection  
+- Improve cropping
+- Modify code to support batch inference
+- Extract trait data such as RGB color, shape, and pattern 
+- Link them to global environmental data such as weather, elevation, predation risk
+- Analyze global patterns of egg traits
+
+**Project Repo:** https://github.com/Imageomics/global-egg-trait
 
 ***
 
