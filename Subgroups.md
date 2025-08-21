@@ -21,21 +21,33 @@ etc
 
 ***
 -->
-## Subgroup 1: Improving Drone-based Functional Trait Ecology using Continuous Latent Spaces
+## Subgroup 1: Seedling/Forest Detection
 
 For the computation side: refer to Issue #14 for additional details. In summary: compare objection detection results with additional features obtained from a continuous latent space method (i.e CTL). 
 
 8/19
 
 Computation Updates
-* Get update from ecology team about data/goals
+* Gain understanding from ecology team about data/goals
 * Set up AWIR (Meilun's data) into YOLO format and implement YOLOv11 on dataset. 2 versions. 
 
 First version: cropped to 1 animal per scene (easy problem)
 
 Second version: larger tiles with multiple animals per scene (harder ish problem)
 
-* Begin annotation/data processing 
+* Set up YOLO training for micro and macro scale plant ecology folks.
+Micro scale: seedling leaf detection from camera image
+
+Macro scale: tree crown detection from aerial image
+
+* Established baseline results from YOLO
+
+TO DO 
+* Train continuous latent space model from available features at micro and macro scale
+
+* Modify YOLOe to incorporate additional visual embeddings in training
+
+
 
 Ecology Updates
 * Plant/Leaf Project: 
