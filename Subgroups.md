@@ -146,7 +146,8 @@ Our group aims to better understand mimicry between different species. In partic
 
 **Project Repository:** https://github.com/Imageomics/mimicry-madness
 
-**Outcomes**: Document and/or link outcomes or results here when accomplished.
+**Outcomes**:
+- Presentation: https://docs.google.com/presentation/d/12vn8RgfFCn3Jn3l7b2vKKbU8M9FXDDDYPA3AWH2qWz8/edit?usp=sharing
 
 ***
 
