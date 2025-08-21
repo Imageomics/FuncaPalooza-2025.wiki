@@ -89,6 +89,7 @@ Both: Have a good time!
 - Ankit Upadhyay
 - Hilmar Lapp
 
+**Project repository**: https://github.com/Imageomics/Funcapalooza-Cicli2
 
 **Outcomes**: 
 
