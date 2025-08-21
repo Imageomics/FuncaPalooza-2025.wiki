@@ -150,11 +150,11 @@ Using citizen science images of bird eggs, we aim to create a global database of
 
 **Members:**
 
-Yu Tsai-Chen
-Paul Metzler
-Marta Jarzyna
-Net Zhang
-(Honorary) Luke Meyers
+Yu Tsai-Chen  
+Paul Metzler  
+Marta Jarzyna  
+Net Zhang  
+(Honorary) Luke Meyers  
 
 **Outcomes:**
 
