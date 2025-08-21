@@ -140,26 +140,34 @@ Our group aims to better understand mimicry between different species. In partic
 
 ## Subgroup 4: Global eggheads
 
-Using citizen science images of bird eggs, we aim to create a global database of egg traits. We plan to use this database to answer questions about related to egg predation and more!
+Using citizen science images of bird eggs, we aim to create a global database of egg traits. We plan to use this database to answer questions related to trait biogeography and function. With this database we can investigate the connections between egg traits, environmental factors, and function, such as the relationship between color and pattern on egg predation.
 
-**Goal:** A dataset of egg traits from around the world, including shape and color. 
+**Goal:** A dataset of egg traits from around the world, including shape, pattern, and color.
 
-🥚 Egg photos will be masked and segmented ✅  
+🥚 Egg photos will be masked and segmented using Grounding DINO and SAM2 ✅  
 🥚 Using traditional CV methods we will determine color and pattern  
-🥚 Using environmental, altitude, latitude, and predator range data, we will determine if color and pattern are related to predation risk
-
+🥚 Using environmental, altitude, latitude, and predator range data, we will determine if color and pattern are related to predation risk  
 
 **Members:**
 
-- Yu Tsai-Chen
-- Paul Metzler
-- Marta Jarzyna
-- Net Zhang
-- (Honorary) Luke Meyers
+Yu Tsai-Chen
+Paul Metzler
+Marta Jarzyna
+Net Zhang
+(Honorary) Luke Meyers
 
+**Outcomes:**
 
-**Outcomes**: 
-- We used grounding DINO and SAM2 to mask and segment egg data
+We merged iNaturalist citizen science photos of eggs with photos from GBIF (Global Biodiversity Information Facility), resulting in a database of 34901 unique photos across 4978 species. We used Grounding DINO and SAM2 to mask and segment egg data resulting in a clean dataset of egg image data. We also collected environmental data that is associated with the geospatial information associated with each photo.
+
+**Next Steps:**
+
+Address false positive predictions from Grounding Dino detection  
+Improve cropping
+Modify code to support batch inference
+Extract trait data such as RGB color, shape, and pattern 
+Link them to global environmental data such as weather, elevation, predation risk
+Analyze global patterns of egg traits
 
 ***
 
