@@ -44,9 +44,9 @@ two levels of representation: image/plant level and object/leaf level.
 
 Action item: annotate leaf level bounding boxes and traits for leaf level
 
-* Land Cover Project: 
+* UAV Forest Canopy Project: 
 
-Action item: install deepforest and labeling boxes with traits
+Action item: segmentation of individual tree crowns, test prediction of tree crown locations with YOLO. Train model on tree crown traits and genera. 
 
 
 **Goals:** 
