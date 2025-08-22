@@ -68,7 +68,7 @@ For the computation side: obtain better performance from object detection method
 **Members:**
 
 - Scott LaRocca
-- Nohemi-Huanca Nunez
+- Nohemi Huanca-Nunez
 - Matt Thompson
 - Will Weaver
 - Meilun Zhou
