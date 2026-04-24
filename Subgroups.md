@@ -75,9 +75,10 @@ For the computation side: obtain better performance from object detection method
 - Natalia Rogova
 - Braedon Lineman
 
+**Project repository**: https://github.com/Imageomics/tree-seedling-detection
 
-**Outcomes**: Document and/or link outcomes or results here when accomplished.
-
+**Outcomes**:
+- Presentation: https://docs.google.com/presentation/d/1dC71Srm7tXkFm9dvkDGpKwtw0jAT-tA4/edit?usp=sharing
 
 ***
 
