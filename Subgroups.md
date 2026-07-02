@@ -206,11 +206,11 @@ Ground beetles have long been exclaimed as bioindicators of ecosystem health. Ho
 
 **Updates**: 
 * 8/19/2025: Part of the group is working on setting up the system to run a SAE model on segmented ground beetle images. Other members of the group are working on compiling NEON site land-use history data. We are also compiling a list of functional traits that have been collected in past ground beetle research. We came up with an approach for quantifying SAE outputs and overlapping them with segmented beetle body parts. Towards the end of the day, the group is annotating images to run the segmentation.
-*6/15/2026: Members of this group submitted a NSF proposal to hopefully continue this work. 
+* 6/15/2026: Members of this group submitted a NSF proposal to hopefully continue this work. 
 
 **Outcomes**: 
 * Pahuja, V., Stevens, S., East, A., Record, S. & Su, Y. 2026. Automatic Image-Level Morphological Trait Annotation for Organismal Images. International Conference on Learning Representations. https://doi.org/10.48550/arXiv.2604.01619 
-* Liu, F., Rayeed, S. M., Stevens, S., East, A., Chiang, C. H., Lee, C., Yi, D., Yang, J., Naik, T., Wang, Z., Kilrain, C., Buckwalter, E. H., Hou, J., Bueno, S. I., Wang, S., Ma, X., Liu, Y., Tao, Z., Zhang, Z., Sokol, E., Belitz, M., Record, S., Stewart, C. V. & Chao, W.-L. 2025. BeetleFlow: An Integrative Deep Learning Pipeline for Beetle Image Processing. NEURIPS Imageomics Workshop. Preprint at https://doi.org/10.48550/arXiv.2511.00255 
+* Liu, F., Rayeed, S. M., Stevens, S., East, A., Chiang, C. H., Lee, C., Yi, D., Yang, J., Naik, T., Wang, Z., Kilrain, C., Buckwalter, E. H., Hou, J., Bueno, S. I., Wang, S., Ma, X., Liu, Y., Tao, Z., Zhang, Z., Sokol, E., Belitz, M., Record, S., Stewart, C. V. & Chao, W.-L. 2025. BeetleFlow: An Integrative Deep Learning Pipeline for Beetle Image Processing. NeurIPS Imageomics Workshop. Preprint at https://doi.org/10.48550/arXiv.2511.00255 
 
 **Project Repos**: 
 * https://github.com/Imageomics/BeetleFlow
